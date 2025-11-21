@@ -12,19 +12,19 @@ let cents : number = parseInt(centsAsString);
 // Calculation
 
 // String converts the number, and parseInt converts it again and then rounds the number down. This will be used again.
-let toonies : number = parseInt(String(cents/200));
+const toonies : number = parseInt(String(cents/200));
 cents = cents % 200;
 
-let loonies: number = parseInt(String(cents / 100));
+const loonies: number = parseInt(String(cents / 100));
 cents = cents % 100;
 
-let quarters: number = parseInt(String(cents / 25));
+const quarters: number = parseInt(String(cents / 25));
 cents = cents % 25;
 
-let dimes: number = parseInt(String(cents / 10));
+const dimes: number = parseInt(String(cents / 10));
 cents = cents % 10;
 
-let nickels: number = parseInt(String(cents / 5));
+const nickels: number = parseInt(String(cents / 5));
 cents = cents % 5;
 
 // Printing
