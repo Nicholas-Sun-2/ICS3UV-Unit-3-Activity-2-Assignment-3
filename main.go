@@ -28,7 +28,7 @@ func main() {
 	cents, _ = strconv.Atoi(centsAsString)
 
 	// Calculation
-	var toonies = cents / 200 // Interger division will always round down in go. Unfortunately, const cannot be used as it will return an error.
+	var toonies = cents / 200 // Integer division will always round down in Go. Unfortunately, const cannot be used as it will return an error.
 	cents = cents % 200
 
 	var loonies = cents / 100
